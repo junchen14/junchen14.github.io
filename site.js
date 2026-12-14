@@ -117,11 +117,14 @@ document.querySelectorAll('.byline-switch').forEach(button => {
 });
 const dialog = $('dialog');
 if (dialog.showModal) {
-  document.querySelectorAll('.figure-link').forEach(link => {
+  document.querySelectorAll('.figure-link, .project-figure').forEach(link => {
+    const entry = link.dataset.paper ? document.getElementById(link.dataset.paper) : link.closest('.paper');
+    const paper = entry?.querySelector('h3 a');
+    if (!paper) return;
+    link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      const paper = link.closest('.paper').querySelector('h3 a');
       $('#figure-heading').textContent = paper.textContent.trim();
       $('#read-paper').href = paper.href;
       $('#original').href = $('#full-size').href = link.href;
