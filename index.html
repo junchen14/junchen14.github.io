@@ -1,488 +1,285 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-  <meta name=viewport content=“width=800”>
-  <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
-  <style type="text/css">
-    /* Color scheme stolen from Sergey Karayev */
-
-    a {
-      color: #1772d0;
-      text-decoration: none;
-    }
-
-    a:focus,
-    a:hover {
-      color: #f09228;
-      text-decoration: none;
-    }
-
-    body,
-    td,
-    th,
-    tr,
-    p,
-    a {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 16px
-    }
-
-    strong {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 16px;
-    }
-
-    heading {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 22px;
-    }
-
-    papertitle {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 16px;
-      font-weight: 700
-    }
-
-    name {
-      font-family: 'Lato', Verdana, Helvetica, sans-serif;
-      font-size: 35px;
-    }
-
-    .one {
-      width: 160px;
-      height: 160px;
-      position: relative;
-    }
-
-    .two {
-      width: 160px;
-      height: 160px;
-      position: absolute;
-      transition: opacity .2s ease-in-out;
-      -moz-transition: opacity .2s ease-in-out;
-      -webkit-transition: opacity .2s ease-in-out;
-    }
-
-    .fade {
-      transition: opacity .2s ease-in-out;
-      -moz-transition: opacity .2s ease-in-out;
-      -webkit-transition: opacity .2s ease-in-out;
-    }
-
-    span.highlight {
-      background-color: #ffffd0;
-    }
-  </style>
-  <link rel="icon" type="image/png" href="seal_icon.png">
-  <title>Jun Chen</title>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta name="description" content="Jun Chen, Member of Technical Staff at Hark. Formerly a Research Scientist at Meta AI. Research on multimodal learning and vision-language models.">
-  <link href='https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
-  <script src="./utils.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jun Chen — Multimodal Learning</title>
+  <meta name="description" content="Jun Chen, Member of Technical Staff at Hark. Research in multimodal learning and vision-language models, including MiniGPT-4, MiniGPT-v2 and LongVU.">
+  <link rel="canonical" href="https://junchen14.github.io/">
+  <meta property="og:title" content="Jun Chen — Multimodal Learning">
+  <meta property="og:description" content="Member of Technical Staff at Hark. Previously at Meta AI and KAUST.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://junchen14.github.io/assets/jun-chen.jpg">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/inter.woff2" type="font/woff2" crossorigin>
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+  </script>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
 </head>
-
 <body>
-  <table width="800" border="0" align="center" cellspacing="0" cellpadding="0">
-    <tr>
-      <td>
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-          <tr>
-            <td width="67%" valign="middle">
-              <p align="center">
-                <name>Jun Chen</name>
-              </p>
-              <p>
-                I am a Member of Technical Staff at <a href="https://hark.com/">Hark</a>. Previously, I was a Research Scientist at Meta AI.
-                I earned my PhD at King Abdullah University of Science and Technology (KAUST), advised by
-                <a href="https://www.mohamed-elhoseiny.com/">Prof. Mohamed Elhoseiny</a>, and stayed on as a postdoctoral researcher.
-              </p>
-              <p>
-                My research focuses on multimodal learning and efficient vision-language models.
-                I helped develop <a href="https://arxiv.org/abs/2102.10407">VisualGPT</a> for image captioning,
-                <a href="https://arxiv.org/abs/2304.10592">MiniGPT-4</a> for conversations about images,
-                and <a href="https://arxiv.org/abs/2310.09478">MiniGPT-v2</a> for tasks such as visual grounding and question answering.
-              </p>
-              <p align="center">
-                <a href="https://scholar.google.com/citations?user=uZNMW7EAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
-                <a href="https://github.com/junchen14">GitHub</a> &nbsp;/&nbsp;
-                <a href="https://www.linkedin.com/in/jun-chen-54a090198/">LinkedIn</a> &nbsp;/&nbsp;
-                <a href="https://x.com/garvinchen2">X</a>
-              </p>
-            </td>
-            <td width="33%">
-              <img src="profile.png" alt="Jun Chen" style="width: 100%;">
-            </td>
-          </tr>
-        </table>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about" aria-label="Jun Chen home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-21 -21 42 42" aria-hidden="true" class="logo" fill="none" stroke="currentColor" stroke-width="1.35"><ellipse rx="19" ry="8" transform="rotate(0)"/><ellipse rx="19" ry="8" transform="rotate(15)"/><ellipse rx="19" ry="8" transform="rotate(30)"/><ellipse rx="19" ry="8" transform="rotate(45)"/><ellipse rx="19" ry="8" transform="rotate(60)"/><ellipse rx="19" ry="8" transform="rotate(75)"/><ellipse rx="19" ry="8" transform="rotate(90)"/><ellipse rx="19" ry="8" transform="rotate(105)"/><ellipse rx="19" ry="8" transform="rotate(120)"/><ellipse rx="19" ry="8" transform="rotate(135)"/><ellipse rx="19" ry="8" transform="rotate(150)"/><ellipse rx="19" ry="8" transform="rotate(165)"/></svg> Jun Chen</a>
+      <nav aria-label="Main" id="nav"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#news">News</a></nav>
+      <div class="actions js-only">
+        <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg class="icon i-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 14.1A9 9 0 0 1 9.9 3.3 9 9 0 1 0 20.7 14.1Z"/></svg><svg class="icon i-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></svg></button>
+        <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="icon i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg class="icon i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
 
+  <main id="main" class="wrap">
+    <section id="about" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Jun Chen<span aria-hidden="true">.</span></h1>
+        <p class="role">Member of Technical Staff at <a href="https://hark.com/" target="_blank" rel="noopener noreferrer">Hark&thinsp;<svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></p>
+      </div>
+      <div class="portrait" aria-hidden="true">
+        <svg class="orbits" viewBox="-246 -215 492 430" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width=".72"><ellipse transform="rotate(-43.00)" rx="228.0" ry="150.0" opacity="0.22"/><ellipse transform="rotate(-40.74)" rx="227.1" ry="150.7" opacity="0.24"/><ellipse transform="rotate(-38.48)" rx="226.3" ry="151.4" opacity="0.26"/><ellipse transform="rotate(-36.22)" rx="225.4" ry="152.1" opacity="0.27"/><ellipse transform="rotate(-33.96)" rx="224.5" ry="152.8" opacity="0.29"/><ellipse transform="rotate(-31.70)" rx="223.7" ry="153.5" opacity="0.31"/><ellipse transform="rotate(-29.43)" rx="222.8" ry="154.2" opacity="0.33"/><ellipse transform="rotate(-27.17)" rx="221.9" ry="154.9" opacity="0.35"/><ellipse transform="rotate(-24.91)" rx="221.0" ry="155.6" opacity="0.37"/><ellipse transform="rotate(-22.65)" rx="220.2" ry="156.3" opacity="0.38"/><ellipse transform="rotate(-20.39)" rx="219.3" ry="157.0" opacity="0.40"/><ellipse transform="rotate(-18.13)" rx="218.4" ry="157.7" opacity="0.42"/><ellipse transform="rotate(-15.87)" rx="217.6" ry="158.3" opacity="0.44"/><ellipse transform="rotate(-13.61)" rx="216.7" ry="159.0" opacity="0.46"/><ellipse transform="rotate(-11.35)" rx="215.8" ry="159.7" opacity="0.48"/><ellipse transform="rotate(-9.09)" rx="215.0" ry="160.4" opacity="0.49"/><ellipse transform="rotate(-6.83)" rx="214.1" ry="161.1" opacity="0.51"/><ellipse transform="rotate(-4.57)" rx="213.2" ry="161.8" opacity="0.53"/><ellipse transform="rotate(-2.30)" rx="212.3" ry="162.5" opacity="0.55"/><ellipse transform="rotate(-0.04)" rx="211.5" ry="163.2" opacity="0.57"/><ellipse transform="rotate(2.22)" rx="210.6" ry="163.9" opacity="0.59"/><ellipse transform="rotate(4.48)" rx="209.7" ry="164.6" opacity="0.60"/><ellipse transform="rotate(6.74)" rx="208.9" ry="165.3" opacity="0.62"/><ellipse transform="rotate(9.00)" rx="208.0" ry="166.0" opacity="0.64"/></g><g fill="currentColor"><circle cx="-197" cy="64" r="4.5"/><circle cx="177" cy="-139" r="5"/><circle cx="158" cy="114" r="3"/></g></svg>
+        <div class="photo"><img src="assets/jun-chen.jpg" fetchpriority="high" width="1280" height="857" alt=""></div>
+      </div>
+      <p class="bio">I build multimodal models that understand images, video, and language. Previously, I was a Research Scientist at <a href="https://ai.meta.com/" target="_blank" rel="noopener noreferrer">Meta AI</a>. I earned my PhD at <a href="https://www.kaust.edu.sa/" target="_blank" rel="noopener noreferrer">KAUST</a>, advised by <a href="https://www.mohamed-elhoseiny.com/" target="_blank" rel="noopener noreferrer">Mohamed Elhoseiny</a>.</p>
+      <div class="socials" aria-label="Profiles"><a class="social-link" href="https://scholar.google.com/citations?user=uZNMW7EAAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon i-scholar" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 0 10.5l4.7 3.8a7.5 7.5 0 0 1 14.6 0l4.7-3.8z"/><circle cx="12" cy="16.3" r="6.2"/></svg><span>Google Scholar</span></a><a class="social-link" href="https://github.com/junchen14" target="_blank" rel="noopener noreferrer"><svg class="icon i-github" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .9A11.4 11.4 0 0 0 8.4 23.1c.6.1.8-.2.8-.55v-2.12c-3.21.66-3.9-1.36-3.9-1.36-.51-1.34-1.3-1.68-1.3-1.68-1.01-.71.08-.7.08-.7 1.14.08 1.77 1.18 1.77 1.18 1.02 1.8 2.71 1.29 3.37 1 .1-.76.4-1.28.73-1.55-2.55-.3-5.23-1.28-5.23-5.65 0-1.25.44-2.26 1.17-3.06-.12-.28-.51-1.44.1-3.02 0 0 .97-.31 3.15 1.16a11.06 11.06 0 0 1 5.74 0c2.19-1.47 3.15-1.16 3.15-1.16.62 1.58.23 2.74.11 3.02a4.4 4.4 0 0 1 1.16 3.06c0 4.38-2.68 5.34-5.24 5.63.42.36.78 1.06.78 2.13v3.12c0 .36.21.67.8.55A11.4 11.4 0 0 0 12 .9Z"/></svg><span>GitHub</span></a><a class="social-link" href="https://www.linkedin.com/in/jun-chen-54a090198/" target="_blank" rel="noopener noreferrer"><svg class="icon i-linkedin" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3.2 1.5h17.6c.94 0 1.7.76 1.7 1.7v17.6c0 .94-.76 1.7-1.7 1.7H3.2a1.7 1.7 0 0 1-1.7-1.7V3.2c0-.94.76-1.7 1.7-1.7Zm1.5 8v9.8h3.1V9.5Zm1.55-5a1.8 1.8 0 1 0 .01 3.6 1.8 1.8 0 0 0-.01-3.6Zm4.1 5v9.8h3.05v-4.85c0-1.3.24-2.49 1.87-2.49s1.62 1.49 1.62 2.59v4.75h3.05v-5.38c0-2.65-.56-4.65-3.63-4.65-1.48 0-2.5.81-2.89 1.58h-.05V9.5Z"/></svg><span>LinkedIn</span></a><a class="social-link" href="https://x.com/garvinchen2" target="_blank" rel="noopener noreferrer"><svg class="icon i-x" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M1.6 2h6.28l5.54 7.47L19.98 2h2.5l-7.91 9L22.8 22h-6.27l-6.1-8.16L3.28 22H.8l8.48-9.68Zm3.65 1.84L17.46 20.2h1.7L6.94 3.84Z"/></svg><span>X</span></a></div>
+    </section>
 
-        <!-- News -->
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-          <tr>
-            <td width="60%" valign="middle">
-              <heading>News</heading>
-              <ul>
-                <li><b>2026-06</b> I joined <a href="https://hark.com/">Hark</a> as a Member of Technical Staff.</li>
-                <li><b>2025-02</b> I joined Meta AI as a Research Scientist.</li>
-                <li><b>2024-05</b> I was a postdoctoral researcher at KAUST.</li>
-                <li><b>2023-12</b> I completed a research internship at Meta in Sunnyvale.</li>
-                <li><b>2023-11</b> I defended my PhD dissertation at KAUST.</li>
-                <li><b>2023-10</b> We released MiniGPT-v2.</li>
-                <li><b>2023-07</b> ICCV 2023 accepted our paper on ZeroSeg.</li>
-                <li><b>2023-05</b> The MiniGPT-4 team was interviewed by <a href="https://thesequence.substack.com/p/the-sequence-chat-deyao-zhu-and-ju">TheSequence</a> and <a href="https://www.mittrchina.com/news/detail/11937">MIT Technology Review</a>.</li>
-                <li><b>2023-04</b> MiniGPT-4 was covered by <a href="https://www.jiqizhixin.com/articles/2023-04-21-5?from=synced&keyword=minigpt-4">机器之心</a> and <a href="https://www.qbitai.com/2023/04/47542.html">量子位</a>.</li>
-                <li><b>2023-04</b> MiniGPT-4 reached <span style="color:red;">10,000 GitHub stars</span> within three days of release!</li>
-                <li><b>2023-04</b> We released Video ChatCaptioner.</li>
-                <li><b>2023-03</b> We released ChatCaptioner.</li>
-                <li><b>2023-02</b> CVPR 2023 accepted our paper on MammalNet.</li>
-                <li><b>2022-08</b> I started a research internship at Meta in Menlo Park.</li>
-                <li><b>2022-02</b> CVPR 2022 accepted our papers on VisualGPT and RelTransformer.</li>
-                <!-- <li> <b>2020-09</b> One paper is published in Bioinformatics </li> -->
-                <li><b>2020-02</b> I started my PhD at KAUST with Prof. Mohamed Elhoseiny.</li>
-                <!-- <li> <b>2019-06</b> Visiting scholar in Birmingham University for 2 months </li> -->
-                <li><b>2018-08</b> I started my master's degree at KAUST.</li>
-              </ul>
-            </td>
-          </tr>
-        </table>
+    <section id="research" class="block" aria-labelledby="research-heading">
+      <div class="section-head">
+        <h2 id="research-heading">Selected research</h2>
+        <a href="#publications" id="all-pubs" class="text-link">All publications <svg class="icon i-down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <a href="https://minigpt-4.github.io/" target="_blank" rel="noopener noreferrer">
+            <div class="cover"><img src="assets/vision.jpg" width="960" height="540" alt=""></div>
+            <div class="project-meta"><h3>MiniGPT-4 <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></h3><span>ICLR 2024</span></div>
+          </a>
+          <p>Connecting a visual encoder to a language model so it can describe and discuss images.</p>
+        </article>
+        <article class="project">
+          <a href="https://minigpt-v2.github.io/" target="_blank" rel="noopener noreferrer">
+            <div class="cover"><img src="assets/grounding.jpg" width="960" height="540" alt=""></div>
+            <div class="project-meta"><h3>MiniGPT-v2 <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></h3><span>arXiv 2023</span></div>
+          </a>
+          <p>One model for describing images, locating objects, and answering visual questions.</p>
+        </article>
+        <article class="project">
+          <a href="https://vision-cair.github.io/LongVU/" target="_blank" rel="noopener noreferrer">
+            <div class="cover"><img src="assets/video.jpg" width="960" height="540" alt=""></div>
+            <div class="project-meta"><h3>LongVU <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></h3><span>ICML 2025</span></div>
+          </a>
+          <p>Compressing long videos while preserving the details needed to answer questions.</p>
+        </article>
+      </div>
+    </section>
 
-        <!-- Researches -->
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-          <tr>
-            <td width="100%" valign="middle">
-              <heading>Research</heading>
-              <p>For the full list of my publications, see <a href="https://scholar.google.com/citations?user=uZNMW7EAAAAJ">Google Scholar</a>.</p>
-            </td>
-          </tr>
-        </table>
+    <section id="publications" class="block" aria-labelledby="publication-heading">
+      <div class="section-head">
+        <h2 id="publication-heading">Publications</h2>
+        <a href="https://scholar.google.com/citations?user=uZNMW7EAAAAJ" target="_blank" rel="noopener noreferrer" class="text-link">Google Scholar <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a>
+      </div>
+      <div class="tools js-only" role="search" aria-label="Filter publications">
+        <label class="search"><svg class="icon i-search" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="query" type="search" placeholder="Search publications" aria-label="Search papers, authors, or venues" autocomplete="off"></label>
+        <label class="year"><select aria-label="Filter by year" id="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option></select><svg class="icon i-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></label>
+      </div>
+      <div id="papers">
+        <article id="videoauto" class="paper" data-year="2026">
+          <div class="venue"><span>CVPR</span> 2026</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_VideoAuto-R1_Video_Auto_Reasoning_via_Thinking_Once_Answering_Twice_CVPR_2026_paper.html" target="_blank" rel="noopener noreferrer">VideoAuto-R1: Video Auto Reasoning via Thinking Once, Answering Twice <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Shuming Liu, Mingchen Zhuge, Changsheng Zhao, <strong>Jun Chen</strong>, Lemeng Wu<span class="byline-rest">, Zechun Liu, Chenchen Zhu, Zhipeng Cai, Chong Zhou, Haozhe Liu, Ernie Chang, Saksham Suri, Hongyu Xu, Qi Qian, Wei Wen, Balakrishnan Varadarajan, Zhuang Liu, Hu Xu, Florian Bordes, Raghuraman Krishnamoorthi, Bernard Ghanem, Vikas Chandra, Yunyang Xiong</span> <button class="byline-switch js-only" aria-expanded="false">+18 more</button></p>
+          </div>
+          
+        </article>
+        <article id="vgent" class="paper" data-year="2025">
+          <div class="venue"><span>NeurIPS</span> 2025</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/91b75715a2ae8f2542b78be31941eac3-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Vgent: Graph-based Retrieval-Reasoning-Augmented Generation For Long Video Understanding <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Xiaoqian Shen, Wenxuan Zhang, <strong>Jun Chen</strong>, Mohamed Elhoseiny</p>
+          </div>
+          
+        </article>
+        <article id="wikiautogen" class="paper" data-year="2025">
+          <div class="venue"><span>ICCV</span> 2025</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/ICCV2025/html/Yang_WikiAutoGen_Towards_Multi-Modal_Wikipedia-Style_Article_Generation_ICCV_2025_paper.html" target="_blank" rel="noopener noreferrer">WikiAutoGen: Towards Multi-Modal Wikipedia-Style Article Generation <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Zhongyu Yang*, <strong>Jun Chen*</strong>, Dannong Xu, Junjie Fei, Xiaoqian Shen, Liangbing Zhao, Chun-Mei Feng, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/wikiautogen.png" class="figure-link" aria-label="View figure for WikiAutoGen: Towards Multi-Modal Wikipedia-Style Article Generation"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="longvu" class="paper" data-year="2025">
+          <div class="venue"><span>ICML</span> 2025</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://proceedings.mlr.press/v267/shen25j.html" target="_blank" rel="noopener noreferrer">LongVU: Spatiotemporal Adaptive Compression for Long Video-Language Understanding <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Xiaoqian Shen, Yunyang Xiong, Changsheng Zhao, Lemeng Wu, <strong>Jun Chen</strong><span class="byline-rest">, Chenchen Zhu, Zechun Liu, Fanyi Xiao, Balakrishnan Varadarajan, Florian Bordes, Zhuang Liu, Hu Xu, Hyunwoo J. Kim, Bilge Soran, Raghuraman Krishnamoorthi, Mohamed Elhoseiny, Vikas Chandra</span> <button class="byline-switch js-only" aria-expanded="false">+12 more</button></p>
+          </div>
+          <a href="images/longvu.png" class="figure-link" aria-label="View figure for LongVU: Spatiotemporal Adaptive Compression for Long Video-Language Understanding"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="dochaystack" class="paper" data-year="2025">
+          <div class="venue"><span>CVPR</span> 2025</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Document_Haystacks__Vision-Language_Reasoning_Over_Piles_of_1000_Documents_CVPR_2025_paper.html" target="_blank" rel="noopener noreferrer">Document Haystacks: Vision-Language Reasoning Over Piles of 1000+ Documents <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen*</strong>, Dannong Xu*, Junjie Fei*, Chun-Mei Feng, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/dochaystack.png" class="figure-link" aria-label="View figure for Document Haystacks: Vision-Language Reasoning Over Piles of 1000+ Documents"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="lomar" class="paper" data-year="2025">
+          <div class="venue"><span>WACV</span> 2025</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/WACV2025/html/Chen_Local_Masked_Reconstruction_for_Efficient_Self-Supervised_Learning_on_High-Resolution_Images_WACV_2025_paper.html" target="_blank" rel="noopener noreferrer">Local Masked Reconstruction for Efficient Self-Supervised Learning on High-Resolution Images <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen*</strong>, Faizan Farooq Khan*, Ming Hu, Ammar Sherif, Zongyuan Ge, Boyang Li, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/lomar.png" class="figure-link" aria-label="View figure for Local Masked Reconstruction for Efficient Self-Supervised Learning on High-Resolution Images"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="minigpt4" class="paper" data-year="2024">
+          <div class="venue"><span>ICLR</span> 2024</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/50623630a2372839c078474efa6c0cb8-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Deyao Zhu*, <strong>Jun Chen*</strong>, Xiaoqian Shen, Xiang Li, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/minigpt4.png" class="figure-link" aria-label="View figure for MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="chatcaptioner" class="paper" data-year="2024">
+          <div class="venue"><span>TMLR</span> 2024</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://arxiv.org/abs/2303.06594" target="_blank" rel="noopener noreferrer">ChatGPT Asks, BLIP-2 Answers: Automatic Questioning Towards Enriched Visual Descriptions <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Deyao Zhu, <strong>Jun Chen*</strong>, Kilichbek Haydarov*, Xiaoqian Shen, Wenxuan Zhang, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/chatcaptioner.png" class="figure-link" aria-label="View figure for ChatGPT Asks, BLIP-2 Answers: Automatic Questioning Towards Enriched Visual Descriptions"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="minigptv2" class="paper" data-year="2023">
+          <div class="venue"><span>arXiv</span> 2023</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://arxiv.org/abs/2310.09478" target="_blank" rel="noopener noreferrer">MiniGPT-v2: Large Language Model as a Unified Interface for Vision-Language Multi-task Learning <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen</strong>, Deyao Zhu, Xiaoqian Shen, Xiang Li, Zechun Liu<span class="byline-rest">, Pengchuan Zhang, Raghuraman Krishnamoorthi, Vikas Chandra, Yunyang Xiong, Mohamed Elhoseiny</span> <button class="byline-switch js-only" aria-expanded="false">+5 more</button></p>
+          </div>
+          <a href="images/minigptv2.png" class="figure-link" aria-label="View figure for MiniGPT-v2: Large Language Model as a Unified Interface for Vision-Language Multi-task Learning"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="zeroseg" class="paper" data-year="2023">
+          <div class="venue"><span>ICCV</span> 2023</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/ICCV2023/html/Chen_Exploring_Open-Vocabulary_Semantic_Segmentation_from_CLIP_Vision_Encoder_Distillation_Only_ICCV_2023_paper.html" target="_blank" rel="noopener noreferrer">Exploring Open-Vocabulary Semantic Segmentation from CLIP Vision Encoder Distillation Only <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen</strong>, Deyao Zhu, Guocheng Qian, Bernard Ghanem, Zhicheng Yan<span class="byline-rest">, Chenchen Zhu, Fanyi Xiao, Sean Chang Culatana, Mohamed Elhoseiny</span> <button class="byline-switch js-only" aria-expanded="false">+4 more</button></p>
+          </div>
+          <a href="images/zeroseg.png" class="figure-link" aria-label="View figure for Exploring Open-Vocabulary Semantic Segmentation from CLIP Vision Encoder Distillation Only"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="mammalnet" class="paper" data-year="2023">
+          <div class="venue"><span>CVPR</span> 2023</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/CVPR2023/html/Chen_MammalNet_A_Large-Scale_Video_Benchmark_for_Mammal_Recognition_and_Behavior_CVPR_2023_paper.html" target="_blank" rel="noopener noreferrer">MammalNet: A Large-Scale Video Benchmark for Mammal Recognition and Behavior Understanding <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen*</strong>, Ming Hu*, Darren J. Coker, Michael L. Berumen, Blair Costelloe, Sara Beery, Anna Rohrbach, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/mammalnet.png" class="figure-link" aria-label="View figure for MammalNet: A Large-Scale Video Benchmark for Mammal Recognition and Behavior Understanding"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="videochatcaptioner" class="paper" data-year="2023">
+          <div class="venue"><span>arXiv</span> 2023</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://arxiv.org/abs/2304.04227" target="_blank" rel="noopener noreferrer">Video ChatCaptioner: Towards Enriched Spatiotemporal Descriptions <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen</strong>, Deyao Zhu, Kilichbek Haydarov, Xiang Li, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/video_chatcaptioner.png" class="figure-link" aria-label="View figure for Video ChatCaptioner: Towards Enriched Spatiotemporal Descriptions"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="visualgpt" class="paper" data-year="2022">
+          <div class="venue"><span>CVPR</span> 2022</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/CVPR2022/html/Chen_VisualGPT_Data-Efficient_Adaptation_of_Pretrained_Language_Models_for_Image_Captioning_CVPR_2022_paper.html" target="_blank" rel="noopener noreferrer">VisualGPT: Data-Efficient Adaptation of Pretrained Language Models for Image Captioning <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen</strong>, Han Guo, Kai Yi, Boyang Li, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/JC2020arXiv.png" class="figure-link" aria-label="View figure for VisualGPT: Data-Efficient Adaptation of Pretrained Language Models for Image Captioning"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="reltransformer" class="paper" data-year="2022">
+          <div class="venue"><span>CVPR</span> 2022</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/CVPR2022/html/Chen_RelTransformer_A_Transformer-Based_Long-Tail_Visual_Relationship_Recognition_CVPR_2022_paper.html" target="_blank" rel="noopener noreferrer">RelTransformer: A Transformer-Based Long-Tail Visual Relationship Recognition <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p><strong>Jun Chen</strong>, Aniket Agarwal, Sherif Abdelkarim, Deyao Zhu, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/reltransformer.png" class="figure-link" aria-label="View figure for RelTransformer: A Transformer-Based Long-Tail Visual Relationship Recognition"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="ltvrr" class="paper" data-year="2021">
+          <div class="venue"><span>ICCV</span> 2021</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://openaccess.thecvf.com/content/ICCV2021/html/Abdelkarim_Exploring_Long_Tail_Visual_Relationship_Recognition_With_Large_Vocabulary_ICCV_2021_paper.html" target="_blank" rel="noopener noreferrer">Exploring Long Tail Visual Relationship Recognition With Large Vocabulary <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Sherif Abdelkarim*, Aniket Agarwal*, Panos Achlioptas, <strong>Jun Chen</strong>, Jiaji Huang, Boyang Li, Kenneth Church, Mohamed Elhoseiny</p>
+          </div>
+          <a href="images/ltvrr.png" class="figure-link" aria-label="View figure for Exploring Long Tail Visual Relationship Recognition With Large Vocabulary"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+        <article id="tpul" class="paper" data-year="2020">
+          <div class="venue"><span>NeurIPS</span> 2020</div>
+          <div class="paper-body">
+            <h3><a class="" href="https://proceedings.neurips.cc/paper_files/paper/2020/hash/310614fca8fb8e5491295336298c340f-Abstract.html" target="_blank" rel="noopener noreferrer">Temporal Positive-unlabeled Learning for Biomedical Hypothesis Generation via Risk Estimation <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Uchenna Akujuobi, <strong>Jun Chen</strong>, Mohamed Elhoseiny, Michael Spranger, Xiangliang Zhang</p>
+          </div>
+          <a href="images/tpul.png" class="figure-link" aria-label="View figure for Temporal Positive-unlabeled Learning for Biomedical Hypothesis Generation via Risk Estimation"><svg class="icon i-figure" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="17" rx="2"/><circle cx="8" cy="9" r="1.6"/><path d="m21 16-5.5-5.5L6 20"/></svg> Figure</a>
+        </article>
+      </div>
+      <div class="js-only" id="empty" hidden>No matching papers. <button type="button" class="text-link" id="reset">Clear filters</button></div>
+      <div class="list-foot">
+        <span>* Equal contribution</span>
+        <button type="button" class="js-only text-link" id="show-papers" aria-controls="papers" aria-expanded="false"><span>Show all publications</span> <svg class="icon i-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button>
+        <span id="total" role="status"></span>
+      </div>
+    </section>
 
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-
-          <!-- Projects -->
-
-          <tr>
-            <td width="25%" id="WikiAutoGen2025-img"></td>
-            <td valign="top" width="75%" id="WikiAutoGen2025-txt"></td>
-          </tr>
-
-
-          <script type="text/javascript">
-            createProjectElement(
-              id = "WikiAutoGen2025", {
-              title: "WikiAutoGen: Towards Multi-Modal Wikipedia-Style Article Generation",
-              paper_url: "https://arxiv.org/pdf/2503.19065",
-              authors: "Zhongyu Yang, Jun Chen, Dannong Xu, Junjie Fei, Xiaoqian Shen, Liangbing Zhao, Chun-Mei Feng, Mohamed Elhoseiny",
-              conference: "ICCV 2025",
-              image: "images/wikiautogen.png",
-              others: null
-            });
-          </script>
-
-          <tr>
-          <td width="25%" id="dochaystack2025-img"></td>
-          <td valign="top" width="75%" id="dochaystack2025-txt"></td>
-          </tr>
-
-
-          <script type="text/javascript">
-            createProjectElement(
-              id = "dochaystack2025", {
-              title: "Document Haystacks: Vision-Language Reasoning Over Piles of 1000+ Documents",
-              paper_url: "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Document_Haystacks__Vision-Language_Reasoning_Over_Piles_of_1000_Documents_CVPR_2025_paper.pdf",
-              authors: "Jun Chen, Dannong Xu, Junjie Fei, Chun-Mei Feng, Mohamed Elhoseiny",
-              conference: "CVPR 2025",
-              image: "images/dochaystack.png",
-              others: null
-            });
-          </script>
-
-
-
-          <tr>
-            <td width="25%" id="longvu2025-img"></td>
-            <td valign="top" width="75%" id="longvu2025-txt"></td>
-          </tr>
-
-
-          <script type="text/javascript">
-            createProjectElement(
-              id = "longvu2025", {
-              title: "Longvu: Spatiotemporal adaptive compression for long video-language understanding",
-              paper_url: "https://arxiv.org/pdf/2410.17434",
-              authors: "Xiaoqian Shen, Yunyang Xiong, Changsheng Zhao, Lemeng Wu, Jun Chen, etc",
-              conference: "ICML 2025",
-              image: "images/longvu.png",
-              others: null
-            });
-          </script>
-
-
-          <tr>
-            <td width="25%" id="MD2022arXiv3-img"></td>
-            <td valign="top" width="75%" id="MD2022arXiv3-txt"></td>
-          </tr>
-
-
-          <script type="text/javascript">
-            createProjectElement(
-              id = "MD2022arXiv3", {
-              title: "MiniGPT-v2: Large Language Model as a Unified Interface for Vision-Language Multi-task Learning",
-              paper_url: "https://arxiv.org/abs/2310.09478",
-              authors: "Jun Chen, Deyao Zhu, Xiaoqian Shen, Xiang Li, Zechun Liu, Pengchuan Zhang, Raghuraman Krishnamoorthi, Vikas Chandra, Yunyang Xiong, Mohamed Elhoseiny",
-              conference: "arXiv",
-              image: "images/minigptv2.png",
-              others: null
-            });
-          </script>
-
-
-
-
-
-          <tr>
-            <td width="25%" id="MD2022arXiv2-img"></td>
-            <td valign="top" width="75%" id="MD2022arXiv2-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "MD2022arXiv2", {
-              title: "Exploring Open-Vocabulary Semantic Segmentation without Human Labels",
-              paper_url: "https://arxiv.org/pdf/2306.00450.pdf",
-              authors: "Jun Chen, Deyao Zhu, Guocheng Qian, Bernard Ghanem, Zhicheng Yan, Chenchen Zhu, Fanyi Xiao, Mohamed Elhoseiny, Sean Chang Culatana",
-              conference: "ICCV 2023 Proceeding",
-              image: "images/zeroseg.png",
-              others: null
-            });
-          </script>
-          <tr>
-            <td width="25%" id="MD2022arXiv1-img"></td>
-            <td valign="top" width="75%" id="MD2022arXiv1-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "MD2022arXiv1", {
-              title: "MammalNet: A Large-Scale Video Benchmark for Mammal Recognition and Behavior Understanding",
-              paper_url: "https://openaccess.thecvf.com/content/CVPR2023/papers/Chen_MammalNet_A_Large-Scale_Video_Benchmark_for_Mammal_Recognition_and_Behavior_CVPR_2023_paper.pdf",
-              authors: "Jun Chen, Ming Hu, Darren J Coker, Michael L Berumen, Blair Costelloe, Sara Beery, Anna Rohrbach, Mohamed Elhoseiny",
-              conference: "CVPR 2023 Proceeding",
-              image: "images/mammalnet.png",
-              others: null
-            });
-          </script>
-
-
-          <tr>
-            <td width="25%" id="HG2023ICLR-img"></td>
-            <td valign="top" width="75%" id="HG2023ICLR-txt"></td>
-          </tr>
-
-
-          <script type="text/javascript">
-            createProjectElement(
-              id = "HG2023ICLR", {
-              title: "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models",
-              paper_url: "https://arxiv.org/abs/2304.10592",
-              authors: "Deyao Zhu*, Jun Chen*, Xiaoqian Shen, Xiang Li and Mohamed Elhoseiny. * indicates equal contribution",
-              conference: "ICLR 2024",
-              image: "images/minigpt4.png",
-              others: null
-            });
-          </script>
-
-          <tr>
-            <td width="25%" id="DL2023ICLR-img"></td>
-            <td valign="top" width="75%" id="DL2023ICLR-txt"></td>
-          </tr>
-
-          <script type="text/javascript">
-            createProjectElement(
-              id = "DL2023ICLR", {
-              title: "Video ChatCaptioner: Towards the Enriched Spatiotemporal Descriptions",
-              paper_url: "https://arxiv.org/pdf/2304.04227.pdf",
-              authors: "Jun Chen, Deyao Zhu, Kilichbek Haydarov, Xiang Li, Mohamed Elhoseiny.",
-              conference: "arXiv",
-              image: "images/video_chatcaptioner.png",
-              others: null
-            });
-          </script>
-
-          <tr>
-            <td width="25%" id="MD2022arXiv-img"></td>
-            <td valign="top" width="75%" id="MD2022arXiv-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "MD2022arXiv", {
-              title: "Chatgpt asks, blip-2 answers: Automatic questioning towards enriched visual descriptions",
-              paper_url: "https://arxiv.org/pdf/2303.06594.pdf",
-              authors: "Deyao Zhu, Jun Chen, Kilichbek Haydarov, Xiaoqian Shen, Wenxuan Zhang, Mohamed Elhoseiny",
-              conference: "arXiv",
-              image: "images/chatcaptioner.png",
-              others: null
-            });
-          </script>
-
-
-          <tr>
-            <td width="25%" id="HG2021arXiv-img"></td>
-            <td valign="top" width="75%" id="HG2021arXiv-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "HG2021arXiv", {
-                title: "Efficient self-supervised vision pretraining with local masked reconstruction",
-                paper_url: "https://arxiv.org/pdf/2206.00790.pdf",
-                authors: "Jun Chen, Ming Hu, Boyang Li, Mohamed Elhoseiny",
-                conference: "arXiv",
-                image: "images/lomar.png",
-                others: null
-              });
-          </script>
-
-          <tr>
-            <td width="25%" id="JC2020arXiv-img"></td>
-            <td valign="top" width="75%" id="JC2020arXiv-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "JC2020arXiv", {
-                title: "VisualGPT: Data-efficient Adaptation of Pretrained Language Models for Image Captioning",
-                paper_url: "https://arxiv.org/abs/2102.10407",
-                authors: "Jun Chen, Han Guo, Kai Yi, Boyang Li, Mohamed Elhoseiny.",
-                conference: "CVPR 2022",
-                image: "images/JC2020arXiv.png",
-                others: null
-              });
-          </script>
-
-          <tr>
-            <td width="25%" id="YC2021udl-img"></td>
-            <td valign="top" width="75%" id="YC2021udl-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "YC2021udl", {
-                title: "RelTransformer: A Transformer-Based Long-Tail Visual Relationship Recognition",
-                paper_url: "https://openaccess.thecvf.com/content/CVPR2022/papers/Chen_RelTransformer_A_Transformer-Based_Long-Tail_Visual_Relationship_Recognition_CVPR_2022_paper.pdf",
-                authors: "Jun Chen, Aniket Agarwal, Sherif Abdelkarim, Deyao Zhu, Mohamed Elhoseiny",
-                conference: "CVPR 2022",
-                image: "images/reltransformer.png",
-                others: null
-              });
-          </script>
-
-          <!-- <tr>
-            <td width="25%" id="HG2020arXiv-img"></td>
-            <td valign="top" width="75%" id="HG2020arXiv-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "HG2020arXiv", {
-                title: "3DRefTransformer: fine-grained object identification in real-world scenes using natural language",
-                paper_url: "https://openaccess.thecvf.com/content/WACV2022/papers/Abdelreheem_3DRefTransformer_Fine-Grained_Object_Identification_in_Real-World_Scenes_Using_Natural_Language_WACV_2022_paper.pdf",
-                authors: "Ahmed Abdelreheem, Ujjwal Upadhyay, Ivan Skorokhodov, Rawan Al Yahya, Jun Chen, Mohamed Elhoseiny",
-                conference: "WACV 2022",
-                image: "images/3dreltransformer.png",
-                others: null
-              });
-          </script> -->
-
-          <!-- <tr>
-            <td width="25%" id="HG2021repl4nlp-img"></td>
-            <td valign="top" width="75%" id="HG2021repl4nlp-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "HG2021repl4nlp", {
-                title: "DeepViral: prediction of novel virus-host interactions from protein sequences and infectious disease phenotypes.",
-                paper_url: "https://watermark.silverchair.com/btab147.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAAxIwggMOBgkqhkiG9w0BBwagggL_MIIC-wIBADCCAvQGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM0KGX37urg0-6Li45AgEQgIICxeA6crI-oXmKaWKO9DV5MFE7XUzJA44bDRiauXiq17tQlv0LiG054P2e4ZK8eBMRwj85PCY4ynXXtMYYtX5NAy34d7ieOFs2DoCLzwNUV25RnwrzVYEbxQMVgzZvy65vtMCtEVljYqE6Sg5iHjU0ZjT9pFX3Q_7PuEw-zHRWp1tHYi13wBDaqUUp-4YzWRCsYCiXKQEmcG_-hmQQsyXfw44TqIDei2v2N3-FdBnpyqT6rfGbhyJVPd5GYOsMeCbh7FFTtlECko2d3ULA4F1V1OuDlDn_8IoJvLVCzePEpO0ob9b2H508Kdc898ruTXks4AsnbXF1W5MMftQ2h4Fn0yDZK9RRfld05kZmwj8wyOh4Nuev659KkSeNS5M-r43NDGl3F-_xouFx1RFrW0BmZ_LRm8OhNbp_QtaDWOeMByHZ48t9oxwu6ZgDs5PcN0V1_gCLPZLbj4WtQEeKmzSyEq416GaCoi2C5wxbXILlAPaQPy3BrDmknlqHia8_sVXNsg0QNpGR6GteX-DGpWGzoMJYfqBUBASgJiqjKhe5Af3yVFJGqB4Wm_EzrmRZJbr4ElshxsrwKVETm-Dp7SdtJTQtz1Zlf8C1LJDwy5ffzbvRVk4t42jINFYomek0aSuC4a-_KH_wobyXCwpcllKOMbYO5fFDNlRZYMbKiQYKbUEM5rXL2YeyqHZ19rtIZVqO2UEcOv1AGrdy30JURp5KGJAZUflANx5UZm9G8FyhYUS3DFoJ36OUCBp0_b0LBdbY-mdQCroeVf9TDkFFoli8Ek9dkrzvMJUUrXIzejh8UFhV9dH8ef7Epg86VC6L55M13mQazmndYLo1HE6GWDtidd2IWhLW-i09Vr2vvruUqLSndhoNuh4GtDKABubd5aA7KMz0bp8goUwYaaqbDZ-AyjPLwyzqK0xfCHgbzYcXaoUV9kcHD9c",
-                authors: "Wang Liu-Wei, Şenay Kafkas, Jun Chen, Nicholas J. Dimonaco, Jesper Tegnér, Robert Hoehndorf.",
-                conference: "Bioinformatics 2021",
-                image: "images/deepviral.png",
-                others: null
-              });
-          </script> -->
-
-
-          <tr>
-            <td width="25%" id="RP2020EMNLP-img"></td>
-            <td valign="top" width="75%" id="RP2020EMNLP-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "RP2020EMNLP", {
-                title: "Exploring Long Tail Visual Relationship Recognition With Large Vocabulary",
-                paper_url: "https://openaccess.thecvf.com/content/ICCV2021/papers/Abdelkarim_Exploring_Long_Tail_Visual_Relationship_Recognition_With_Large_Vocabulary_ICCV_2021_paper.pdf",
-                authors: "Sherif Abdelkarim1, Aniket Agarwal, Panos Achlioptas, Jun Chen,Jiaji Huang, Boyang Li5, Kenneth Church, Mohamed Elhoseiny",
-                conference: "ICCV 2021",
-                image: "images/ltvrr.png",
-                others: null
-              });
-          </script>
-
-
-          <tr>
-            <td width="25%" id="HG2020AAAI-img"></td>
-            <td valign="top" width="75%" id="HG2020AAAI-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "HG2020AAAI", {
-                title: "Temporal Positive-unlabeled Learning for Biomedical Hypothesis Generation via Risk Estimation",
-                paper_url: "https://arxiv.org/abs/2001.04362",
-                authors: "Uchenna Akujuobi, Jun Chen, Mohamed Elhoseiny, Michael Spranger, Xiangliang Zhang",
-                conference: "NeurIPS 2020",
-                image: "images/tpul.png",
-                others: null
-              });
-          </script>
-
-          <!-- Projects
-          <tr>
-            <td width="25%" id="HG2019NAACL-img"></td>
-            <td valign="top" width="75%" id="HG2019NAACL-txt"></td>
-          </tr>
-          <script type="text/javascript">
-            createProjectElement(
-              id = "HG2019NAACL", {
-                title: "Predicting candidate genes from phenotypes, functions and anatomical site of expression",
-                paper_url: "https://watermark.silverchair.com/btaa879.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAAw8wggMLBgkqhkiG9w0BBwagggL8MIIC-AIBADCCAvEGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMFekV-VBUFpXPVgTAAgEQgIICwnQJtkC9ZfsOcxUVQSMWnV9aS1EV4NnvmX2uIuzkGI_m4FZAK49esDFyIOlanE06FxJA6A9XLArUKdo7fN-50K9hMo7E6HS_9W9v4SA7LNiogNt5b5Vby2RUmJJdwJLA1yidWwmV_u1JxmMqaaYDVvIiSR0dBi3GfgpEIm-Rpnl6Tb337vMoqVYTkGhOYPf7QCsRpmVVaRDA9U4UNz8JSPIf5BxwYbiE0y6BtPSr8V5EYnZhKDyTZazW3df_oIdaZm39opwvOZD_jvfJ8LzWq1Q8fJvHTf4W65PgVZsIA0Mv78Eyns3Kgjip4b6xrcbyaW7-5YS48zQDhoIdaXBacSzcsh-AfLbhkRS069SL9wiNCILf1R-2qwa1VoGjoj3ohJIuxE490zPCg-kX3qtPTy3IXT-4Uo_nrzXXxSi8ivE1wX6q8_IMEHpm40FCuWhAtYm6ogsrUwe2kQyLPs0qLmqyQycu1IFzAkbw9futS7ZmkIV9T12MVDLsVN54sMNF7UGVKGO14vcerQR-495swCgNTksSC51SAzivCQwS2EPbFC7lqdY_cRs8EPJjRmIjVTbX4GeCOXhYtjecVIjtaCpZqL_IXfdHLyVQPvsqi_jRvf8rY8IiGqsxTYf_66mYvl7W8EQVFzRhNu4I-Md0cQ1YTFFKC_cQjKpgIl3dotEd6N6r4TI27DpInrbf51RcKd2eOpKfqBTPze4oNZ1bsOz84V114Bf6cGX9GL9sAkFAq_kLHSMtUU3wVlzcD9N72YhUEvQWXzqk_WoaVDNMwRTG_SbXd3WcsIVlrupoHf-fEde-BagKltWHwMac3s4gpQSCjxrWn8nP-F3H8uO2HXkfSK8ja6jiRO1Luom8iH_Yl9GoTyraTcUAf147XtjEqluBG62RwzecWdayocaSJXkzFV-zal0s505Nxrzd9feuVC8",
-                authors: "Jun Chen, Azza Althagafi, Robert Hoehndorf",
-                conference: "Bioinformatics 2020",
-                image: "images/bioinformatics.jpeg",
-                others: null
-              });
-          </script> -->
-
-
-
-          <!-- <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-            <tr>
-              <td>
-                <br>
-                <p align="right">
-                  <font size="2">
-                    <a href="https://people.eecs.berkeley.edu/~barron/">This guy makes a nice webpage.</a>
-                  </font>
-                </p>
-              </td>
-            </tr>
-          </table> -->
-
-          <script type="text/javascript">
-            var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-            document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-          </script>
-          <script type="text/javascript">
-            try {
-              var pageTracker = _gat._getTracker("UA-7580334-1");
-              pageTracker._trackPageview();
-            } catch (err) {}
-          </script>
-      </td>
-    </tr>
-  </table>
+    <section id="experience" class="block timeline" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <ol class="roles">
+<li><span class="date">2026 – Present</span><div><h3><a class="" href="https://hark.com/" target="_blank" rel="noopener noreferrer">Hark <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a></h3><p>Member of Technical Staff</p></div></li>
+<li><span class="date">2025 – 2026</span><div><h3>Meta AI</h3><p>Research Scientist</p></div></li>
+<li><span class="date">2024 – 2025</span><div><h3>KAUST</h3><p>Postdoctoral Researcher</p></div></li>
+<li><span class="date">2022 &amp; 2023</span><div><h3>Meta</h3><p>Research Intern, Menlo Park &amp; Sunnyvale</p></div></li>
+<li><span class="date">2018 – 2023</span><div><h3>KAUST</h3><p>MS and PhD in Computer Science</p></div></li>
+      </ol>
+    </section>
+    <section id="news" class="block timeline" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <div class="news-list">
+        <ol>
+<li><span class="date">Jun 2026</span><p>I joined <a class="" href="https://hark.com/" target="_blank" rel="noopener noreferrer">Hark</a> as a Member of Technical Staff.</p></li>
+<li><span class="date">Jun 2026</span><p><a class="" href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_VideoAuto-R1_Video_Auto_Reasoning_via_Thinking_Once_Answering_Twice_CVPR_2026_paper.html" target="_blank" rel="noopener noreferrer">VideoAuto-R1</a> was published at CVPR 2026.</p></li>
+<li><span class="date">Dec 2025</span><p>Our NeurIPS 2025 paper <a class="" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/91b75715a2ae8f2542b78be31941eac3-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Vgent</a> uses graphs to find relevant moments in long videos.</p></li>
+<li><span class="date">Oct 2025</span><p>Our ICCV 2025 paper <a class="" href="https://openaccess.thecvf.com/content/ICCV2025/html/Yang_WikiAutoGen_Towards_Multi-Modal_Wikipedia-Style_Article_Generation_ICCV_2025_paper.html" target="_blank" rel="noopener noreferrer">WikiAutoGen</a> generates illustrated articles from images and text.</p></li>
+<li><span class="date">Jul 2025</span><p>ICML 2025 featured <a class="" href="https://proceedings.mlr.press/v267/shen25j.html" target="_blank" rel="noopener noreferrer">LongVU</a>, our method for compressing long videos.</p></li>
+        </ol>
+        <details>
+          <summary class="text-link"><span class="more">Older news</span><span class="less">Hide older news</span> <svg class="icon i-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+          <ol>
+<li><span class="date">Jun 2025</span><p><a class="" href="https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Document_Haystacks__Vision-Language_Reasoning_Over_Piles_of_1000_Documents_CVPR_2025_paper.html" target="_blank" rel="noopener noreferrer">Document Haystacks</a> appeared at CVPR 2025.</p></li>
+<li><span class="date">Feb 2025</span><p>I joined Meta AI as a Research Scientist.</p></li>
+<li><span class="date">May 2024</span><p>I was a postdoctoral researcher at KAUST.</p></li>
+<li><span class="date">Dec 2023</span><p>I completed a research internship at Meta in Sunnyvale.</p></li>
+<li><span class="date">Nov 2023</span><p>I defended my PhD dissertation at KAUST.</p></li>
+<li><span class="date">Oct 2023</span><p>We released MiniGPT-v2.</p></li>
+<li><span class="date">Jul 2023</span><p>ICCV 2023 accepted our paper on ZeroSeg.</p></li>
+<li><span class="date">May 2023</span><p><a class="" href="https://thesequence.substack.com/p/the-sequence-chat-deyao-zhu-and-ju" target="_blank" rel="noopener noreferrer">TheSequence</a> and <a class="" href="https://www.mittrchina.com/news/detail/11937" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> interviewed our MiniGPT-4 team.</p></li>
+<li><span class="date">Apr 2023</span><p><a class="" href="https://www.jiqizhixin.com/articles/2023-04-21-5?from=synced&amp;keyword=minigpt-4" target="_blank" rel="noopener noreferrer">机器之心</a> and <a class="" href="https://www.qbitai.com/2023/04/47542.html" target="_blank" rel="noopener noreferrer">量子位</a> covered MiniGPT-4.</p></li>
+<li><span class="date">Apr 2023</span><p>MiniGPT-4 reached 10,000 GitHub stars in its first three days.</p></li>
+<li><span class="date">Apr 2023</span><p>We released Video ChatCaptioner.</p></li>
+<li><span class="date">Mar 2023</span><p>We released ChatCaptioner.</p></li>
+<li><span class="date">Feb 2023</span><p>CVPR 2023 accepted our paper on MammalNet.</p></li>
+<li><span class="date">Aug 2022</span><p>I started a research internship at Meta in Menlo Park.</p></li>
+<li><span class="date">Feb 2022</span><p>CVPR 2022 accepted VisualGPT and RelTransformer.</p></li>
+<li><span class="date">Feb 2020</span><p>I started my PhD at KAUST with Prof. Mohamed Elhoseiny.</p></li>
+<li><span class="date">Aug 2018</span><p>I began my master’s degree at KAUST.</p></li>
+          </ol>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="-21 -21 42 42" aria-hidden="true" class="logo" fill="none" stroke="currentColor" stroke-width="1.35"><ellipse rx="19" ry="8" transform="rotate(0)"/><ellipse rx="19" ry="8" transform="rotate(15)"/><ellipse rx="19" ry="8" transform="rotate(30)"/><ellipse rx="19" ry="8" transform="rotate(45)"/><ellipse rx="19" ry="8" transform="rotate(60)"/><ellipse rx="19" ry="8" transform="rotate(75)"/><ellipse rx="19" ry="8" transform="rotate(90)"/><ellipse rx="19" ry="8" transform="rotate(105)"/><ellipse rx="19" ry="8" transform="rotate(120)"/><ellipse rx="19" ry="8" transform="rotate(135)"/><ellipse rx="19" ry="8" transform="rotate(150)"/><ellipse rx="19" ry="8" transform="rotate(165)"/></svg> © Jun Chen</span>
+    <a href="#about">Back to top <svg class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+  <dialog aria-labelledby="figure-heading">
+    <form method="dialog"><button aria-label="Close figure" autofocus><svg class="icon i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></form>
+    <h3 id="figure-heading"></h3>
+    <a id="original" target="_blank" rel="noopener noreferrer" aria-label="Open full-size figure"><img alt=""></a>
+    <div class="dialog-links">
+      <a class="text-link" target="_blank" rel="noopener noreferrer" id="read-paper">Read paper <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a>
+      <a class="text-link" target="_blank" rel="noopener noreferrer" id="full-size">Full-size figure <svg class="icon i-out" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></svg></a>
+    </div>
+  </dialog>
 </body>
-
 </html>
