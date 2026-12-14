@@ -37,8 +37,10 @@ const links = Array.from(nav.querySelectorAll('a'));
 const sections = links.map(link => $(link.hash));
 function highlightNav() {
   const end = scrollY > 0 && innerHeight + scrollY >= root.scrollHeight - 2;
-  const current = end ? sections.length - 1 :
-    Math.max(0, sections.findLastIndex(section => section.getBoundingClientRect().top <= 130));
+  // A tall viewport can show both closing sections at the same scroll position.
+  const keepExperience = location.hash === '#experience' && $('#experience').getBoundingClientRect().top >= 0;
+  const current = end ? sections.indexOf(keepExperience ? $('#experience') : $('#news')) :
+    Math.max(0, sections.filter(section => section.getBoundingClientRect().top <= 135).length - 1);
   links.forEach((link, index) => {
     if (index === current) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
@@ -55,58 +57,98 @@ function scheduleHighlight() {
 window.addEventListener('scroll', scheduleHighlight, {passive: true});
 window.addEventListener('resize', scheduleHighlight);
 window.addEventListener('load', highlightNav);
+window.addEventListener('hashchange', scheduleHighlight);
 
-// Keep the complete, linkable bibliography in HTML even without JavaScript.
+// The DOM keeps all publication data and links available without JavaScript.
+const papers = Array.from(document.querySelectorAll('.paper'));
+const featured = papers.filter(p => p.hasAttribute('data-selected'))
+  .sort((a, b) => Number(a.dataset.selected) - Number(b.dataset.selected));
+const list = $('#papers');
 const query = $('#query');
 const year = $('#year');
-const papers = Array.from(document.querySelectorAll('.paper'));
+const search = $('#search-button');
+const filters = $('#filters');
+const selected = $('#selected');
+const all = $('#all-pubs');
 const show = $('#show-papers');
-const limit = 6;
-const normalize = text => text.toLowerCase().replace(/[\s:.,–—-]+/g, ' ').trim();
-const index = papers.map(p => {
+const normalize = value => value.toLowerCase().replace(/[\s:.,–—-]+/g, ' ').trim();
+const index = new Map(papers.map(p => {
   const authors = p.querySelector('p').cloneNode(true);
   authors.querySelector('button')?.remove();
   const text = normalize([p.querySelector('.venue').textContent,
     p.querySelector('h3').textContent, authors.textContent, p.id].join(' '));
-  return text + ' ' + text.replaceAll(' ', '');
-});
-let expanded = papers.some(p => '#' + p.id === location.hash);
+  return [p, text + ' ' + text.replaceAll(' ', '')];
+}));
+let fullList = false;
+let beforeSearch = false;
 function filterPapers() {
   const words = normalize(query.value).split(' ');
-  const filtering = !!(query.value.trim() || year.value);
   let count = 0;
-  papers.forEach((paper, i) => {
-    const matches = (!year.value || year.value === paper.dataset.year) &&
-      words.every(word => index[i].includes(word));
-    if (matches) count++;
-    paper.hidden = !matches || (!expanded && !filtering && count > limit);
-  });
-  $('#total').textContent = (expanded || filtering ? count : Math.min(limit, count)) + ' of ' + papers.length + ' papers';
+  for (const p of papers) {
+    const visible = fullList
+      ? (!year.value || p.dataset.year === year.value) && words.every(w => index.get(p).includes(w))
+      : featured.includes(p);
+    p.hidden = !visible;
+    if (visible) count++;
+  }
+  $('#total').textContent = count + (count === 1 ? ' paper' : ' papers');
   $('#empty').hidden = count > 0;
-  show.hidden = filtering || papers.length <= limit;
-  show.setAttribute('aria-expanded', String(expanded));
-  show.querySelector('span').textContent = expanded ? 'Show fewer papers' : 'Show all ' + papers.length + ' papers';
+  show.hidden = !filters.hidden;
   scheduleHighlight();
 }
+function displayPapers(allPapers, searching = false) {
+  fullList = allPapers;
+  for (const p of fullList ? papers : featured) list.append(p);
+  selected.setAttribute('aria-pressed', String(!fullList));
+  all.setAttribute('aria-pressed', String(fullList));
+  show.querySelector('span').textContent = fullList ? 'Show selected papers' : 'View all publications';
+  show.classList.toggle('reverse', fullList);
+  search.setAttribute('aria-expanded', String(searching));
+  search.setAttribute('aria-label', searching ? 'Close search' : 'Search publications');
+  filters.hidden = !searching;
+  query.value = year.value = '';
+  filterPapers();
+  if (searching) query.focus({preventScroll:true});
+}
+function endSearch() {
+  displayPapers(beforeSearch);
+  search.focus({preventScroll:true});
+}
+selected.addEventListener('click', () => displayPapers(false));
+all.addEventListener('click', () => displayPapers(true));
+search.addEventListener('click', () => {
+  if (!filters.hidden) return endSearch();
+  beforeSearch = fullList;
+  displayPapers(true, true);
+});
+filters.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !query.value) endSearch();
+});
 query.addEventListener('input', filterPapers);
 year.addEventListener('change', filterPapers);
-function clearFilters() {
+$('#reset').addEventListener('click', () => {
   year.value = query.value = '';
   filterPapers();
-}
-$('#reset').addEventListener('click', () => {
-  clearFilters();
   query.focus();
 });
-$('#all-pubs').addEventListener('click', () => {
-  expanded = true;
-  clearFilters();
-});
 show.addEventListener('click', () => {
-  expanded = !expanded;
-  filterPapers();
-  if (!expanded) $('#publications').scrollIntoView();
+  displayPapers(!fullList);
+  (fullList ? all : selected).focus({preventScroll:true});
+  $('#publications').scrollIntoView();
 });
+function showLinkedPaper() {
+  const target = papers.find(p => '#' + p.id === location.hash);
+  if (!target) return;
+  if (target.hidden) displayPapers(true);
+  target.scrollIntoView();
+}
+window.addEventListener('hashchange', showLinkedPaper);
+for (const link of document.querySelectorAll('#about a[href^="#"]')) {
+  link.addEventListener('click', () => {
+    const target = $(link.hash);
+    if (target?.hidden) displayPapers(false);
+  });
+}
 document.querySelectorAll('.byline-switch').forEach(button => {
   button.dataset.label = button.textContent;
   button.addEventListener('click', () => {
@@ -117,8 +159,8 @@ document.querySelectorAll('.byline-switch').forEach(button => {
 });
 const dialog = $('dialog');
 if (dialog.showModal) {
-  document.querySelectorAll('.figure-link, .project-figure').forEach(link => {
-    const entry = link.dataset.paper ? document.getElementById(link.dataset.paper) : link.closest('.paper');
+  document.querySelectorAll('.figure-link').forEach(link => {
+    const entry = link.closest('.paper');
     const paper = entry?.querySelector('h3 a');
     if (!paper) return;
     link.setAttribute('aria-haspopup', 'dialog');
@@ -130,6 +172,8 @@ if (dialog.showModal) {
       $('#original').href = $('#full-size').href = link.href;
       $('#original img').alt = 'Research figure from ' + paper.textContent.trim();
       $('#original img').src = link.href;
+      $('#description').textContent = link.dataset.caption;
+      $('#description').hidden = !link.dataset.caption;
       dialog.showModal();
     });
   });
@@ -140,5 +184,6 @@ if (dialog.showModal) {
         event.clientY < box.top || event.clientY > box.bottom) dialog.close();
   });
 }
-filterPapers();
 root.classList.add('js');
+displayPapers(false);
+showLinkedPaper();
